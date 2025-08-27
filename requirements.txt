@@ -1,0 +1,4 @@
+spacy
+pymupdf
+python-docx
+pandas
